@@ -1,6 +1,6 @@
 cask "fixdock" do
-  version "1.3.0"
-  sha256 "968bad16f2fc25085f3cbad45532dd1e22a22049e03c97d157d5dd1954ec7f1f"
+  version "1.4.0"
+  sha256 "896e33c3085d4f9921fcfc4ebe8a25412e0f4156b09702ab6ee54aab5cc6a489"
 
   url "https://github.com/qaws81877/FixDock/releases/download/v#{version}/FixDock-#{version}.zip"
   name "FixDock"
